@@ -1,0 +1,19 @@
+# Local credentials and environment files
+.env
+*.env
+
+# Java/Eclipse build output
+build/
+target/
+.settings/
+.classpath
+.project
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
